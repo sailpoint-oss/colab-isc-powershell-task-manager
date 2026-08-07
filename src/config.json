@@ -2,7 +2,7 @@
     "General": {
         "tenant": "<tenant-name>",
         "domain": "identitynow",
-        "sdkVersion": "1.4.3",
+        "sdkVersion": "2.1.11",
         "logFileName": "log",
         "logLevel": 3
     },
